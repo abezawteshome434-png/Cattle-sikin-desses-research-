@@ -1,3 +1,272 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="google-site-verification" content="f_cWmIoy84qtGpfa20dth2KMz-CYfcTP0eNVn0IvnpE" />
+<meta name="description" content="Research proposal on detecting and classifying visible cattle skin diseases using computer vision and digital image processing.">
+<title>Cattle Skin Disease Detection Research | Abezaw Te</title>
+<style>
+:root{--navy:#10243a;--blue:#1f6feb;--teal:#0f766e;--ink:#1f2937;--muted:#64748b;--paper:#f7fafc;--line:#e2e8f0}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.7;background:#fff}
+header{background:linear-gradient(135deg,#10243a,#174b63);color:white;padding:64px 20px 58px}
+.wrap{max-width:1050px;margin:auto;padding:0 20px}
+.eyebrow{text-transform:uppercase;letter-spacing:2px;font-size:.78rem;color:#a9d9e7;font-weight:bold}
+h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.15;margin:14px 0;max-width:850px}
+.subtitle{font-size:1.12rem;color:#dbeafe;max-width:780px}
+.author{margin-top:28px;color:#e2e8f0}
+nav{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line);z-index:5;overflow-x:auto;white-space:nowrap}
+nav .wrap{display:flex;gap:22px;padding-top:12px;padding-bottom:12px}
+nav a{color:#334155;text-decoration:none;font-size:.9rem;font-weight:600}
+nav a:hover{color:var(--blue)}
+main{padding:30px 0 70px}
+section{padding:30px 0;border-bottom:1px solid var(--line);scroll-margin-top:65px}
+h2{color:var(--navy);font-size:1.7rem;margin:0 0 14px}
+h3{color:#174b63;margin:22px 0 8px;font-size:1.12rem}
+p{margin:8px 0 14px}
+.lead{font-size:1.08rem;color:#334155}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:18px 0}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:18px}
+.card h3{margin:0 0 8px}
+.tag{display:inline-block;background:#e8f1ff;color:#174b63;border-radius:30px;padding:4px 10px;font-size:.8rem;font-weight:bold}
+ol,ul{padding-left:23px}
+li{margin:7px 0}
+.workflow{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:20px 0}
+.step{background:#eff6ff;border:1px solid #bfdbfe;border-radius:10px;padding:14px;text-align:center}
+.step strong{display:block;color:#174b63}
+.step span{font-size:.88rem;color:#475569}
+table{width:100%;border-collapse:collapse;margin:16px 0;font-size:.95rem}
+th,td{padding:11px;border:1px solid var(--line);text-align:left}
+th{background:#eff6ff;color:#174b63}
+.note{background:#fff8e7;border-left:4px solid #d69e2e;padding:14px 16px;border-radius:6px;margin:18px 0}
+footer{background:var(--navy);color:#dbeafe;padding:28px 20px;text-align:center}
+footer a{color:#fff}
+.small{font-size:.9rem;color:var(--muted)}
+.button{display:inline-block;margin-top:12px;background:#fff;color:#174b63;padding:10px 16px;border-radius:8px;text-decoration:none;font-weight:bold}
+@media(max-width:600px){
+header{padding:45px 0}
+nav .wrap{gap:16px}
+table{font-size:.85rem}
+th,td{padding:8px}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="wrap">
+<div class="eyebrow">Computer Vision · Digital Image Processing · Cattle Health</div>
+<h1>Detection and Classification of Visible Cattle Skin Diseases Using Computer Vision and Digital Image Processing</h1>
+<p class="subtitle">A research proposal exploring image-based identification and classification of visible cattle skin conditions.</p>
+<div class="author">Prepared by <strong>Abezaw Te</strong> · 2027</div>
+<a class="button" href="#overview">Explore the Research</a>
+</div>
+</header>
+<nav>
+<div class="wrap">
+<a href="#overview">Overview</a>
+<a href="#background">Background</a>
+<a href="#problem">Problem</a>
+<a href="#objectives">Objectives</a>
+<a href="#literature">Related Work</a>
+<a href="#methodology">Methodology</a>
+<a href="#schedule">Work Plan</a>
+<a href="#references">References</a>
+</div>
+</nav>
+<main class="wrap">
+
+<section id="overview">
+<h2>Research Overview</h2>
+<p class="lead">Cattle contribute to food production, household income, and agricultural livelihoods. Visible skin diseases can affect animal health, productivity, and economic value. This proposal examines how computer vision and digital image processing may support the identification and classification of selected visible cattle skin conditions from images.</p>
+<div class="grid">
+<div class="card">
+<span class="tag">Research focus</span>
+<h3>Image-based analysis</h3>
+<p>Investigating visual information in cattle skin images for disease classification.</p>
+</div>
+<div class="card">
+<span class="tag">Study classes</span>
+<h3>Four categories</h3>
+<p>Lumpy skin disease, ringworm, wart disease, and healthy skin.</p>
+</div>
+<div class="card">
+<span class="tag">Research stage</span>
+<h3>Proposal</h3>
+<p>This website presents the proposed study, not completed experiments or validated results.</p>
+</div>
+</div>
+</section>
+
+<section id="background">
+<h2>1. Introduction and Background</h2>
+<p>Cattle are important sources of milk, meat, income, and other agricultural products. Their health is therefore closely connected to the livelihoods of many communities. Skin diseases may cause discomfort, damage to the skin, reduced productivity, and financial losses.</p>
+<p>In many settings, identifying cattle skin diseases depends on direct visual observation and veterinary experience. This approach can be challenging when symptoms look similar, when veterinary services are difficult to access, or when many animals need to be examined.</p>
+<p>Computer vision is a field of artificial intelligence that enables computers to interpret information from images. Digital image processing provides techniques for improving and preparing images, including resizing, noise reduction, enhancement, and segmentation. These techniques may help prepare cattle skin images for automated analysis.</p>
+</section>
+
+<section id="problem">
+<h2>2. Statement of the Problem</h2>
+<p>Traditional identification of visible cattle skin diseases relies heavily on human observation and professional experience. This may be time-consuming and difficult in areas with limited access to veterinary services. In addition, some skin conditions can have similar visual symptoms, making classification challenging.</p>
+<p>Image-based analysis also faces technical challenges. Differences in lighting, image quality, camera distance, background, and the appearance of symptoms can affect the quality of collected images and the performance of a classification approach. This research proposes to investigate image preparation, visual features, and classification methods for selected visible cattle skin disease categories.</p>
+</section>
+
+<section id="objectives">
+<h2>3. Objectives of the Study</h2>
+<h3>3.1 General Objective</h3>
+<p>To investigate the detection and classification of visible cattle skin diseases using computer vision and digital image processing.</p>
+<h3>3.2 Specific Objectives</h3>
+<ul>
+<li>To identify visible cattle skin disease categories that can be investigated using images.</li>
+<li>To explore and prepare a dataset of healthy and diseased cattle skin images.</li>
+<li>To investigate image preprocessing techniques that can improve image quality.</li>
+<li>To identify useful visual features, including color, texture, and shape.</li>
+<li>To propose suitable classification methods and an evaluation approach.</li>
+</ul>
+</section>
+
+<section id="questions">
+<h2>4. Research Questions</h2>
+<ol>
+<li>Which visible cattle skin disease categories can be investigated through image-based analysis?</li>
+<li>How can digital image processing techniques improve the quality of cattle skin images?</li>
+<li>Which visual features may be useful for distinguishing the selected categories?</li>
+<li>How can the performance of the proposed classification approach be evaluated?</li>
+</ol>
+</section>
+
+<section id="classes">
+<h2>5. Selected Image Categories</h2>
+<div class="grid">
+<div class="card">
+<h3>Lumpy Skin Disease</h3>
+<p>A cattle skin disease category to be represented by appropriately labelled images for visual analysis.</p>
+</div>
+<div class="card">
+<h3>Ringworm</h3>
+<p>A skin condition included as one of the proposed image classification categories.</p>
+</div>
+<div class="card">
+<h3>Wart Disease</h3>
+<p>A visible skin condition included in the proposed set of classification categories.</p>
+</div>
+<div class="card">
+<h3>Healthy Skin</h3>
+<p>Images of healthy cattle skin to provide a comparison category.</p>
+</div>
+</div>
+<p class="small">The categories and their image labels will need to be checked carefully using reliable dataset documentation and, where possible, veterinary expertise.</p>
+</section>
+
+<section id="literature">
+<h2>6. Literature Review and Related Works</h2>
+<p>Previous studies have explored the use of image processing, deep learning, and mobile-based systems for cattle disease identification. The following works are identified in the proposal as related studies:</p>
+<div class="card">
+<h3>Lake (2019) — Addis Ababa University</h3>
+<p>A mobile expert system for cattle disease diagnosis using image processing and deep learning, including a Convolutional Neural Network (CNN) approach.</p>
+</div>
+<div class="card">
+<h3>Gedefa, Mamo, and Olana (2023) — Jimma University</h3>
+<p>A study on cattle skin disease classification using deep learning, considering ringworm, lumpy skin disease, wart disease, and healthy cases.</p>
+</div>
+<div class="card">
+<h3>Saqib et al. (2024) — PLOS ONE</h3>
+<p>A study on lumpy skin disease diagnosis using MobileNetV2 and the RMSProp optimization method, published in PLOS ONE, volume 19, issue 8.</p>
+</div>
+<p class="note"><strong>Academic note:</strong> Full bibliographic details, titles, page numbers, and DOI or repository links should be checked against the original publications before final submission.</p>
+</section>
+
+<section id="methodology">
+<h2>7. Research Methodology</h2>
+<p>The study proposes a quantitative and experimental approach. The planned workflow moves from image dataset exploration to preprocessing, feature extraction, classification, and evaluation.</p>
+<div class="workflow">
+<div class="step"><strong>1. Data Collection</strong><span>Explore labelled cattle skin images</span></div>
+<div class="step"><strong>2. Preprocessing</strong><span>Resize, normalize, reduce noise, enhance</span></div>
+<div class="step"><strong>3. Feature Extraction</strong><span>Analyze color, texture, and shape</span></div>
+<div class="step"><strong>4. Classification</strong><span>Investigate suitable classifiers</span></div>
+<div class="step"><strong>5. Evaluation</strong><span>Assess performance with metrics</span></div>
+</div>
+<h3>7.1 Data Collection</h3>
+<p>Explore available healthy and diseased cattle skin image datasets. Check image labels, category coverage, image quality, and the reliability of the source. Dataset suitability and permission for use should be considered.</p>
+<h3>7.2 Image Preprocessing</h3>
+<p>Prepare images by resizing them to a consistent dimension and applying normalization where appropriate. Noise reduction and image enhancement may be used to improve visual quality. Segmentation may be investigated when separating the affected skin region from the background is necessary.</p>
+<h3>7.3 Feature Extraction</h3>
+<p>Investigate visual characteristics that may help distinguish categories:</p>
+<ul>
+<li><strong>Color:</strong> color patterns and variations visible in the skin region.</li>
+<li><strong>Texture:</strong> surface patterns, roughness, and local appearance.</li>
+<li><strong>Shape:</strong> visible forms, boundaries, and lesion patterns.</li>
+</ul>
+<h3>7.4 Classification</h3>
+<p>Support Vector Machine (SVM) and Random Forest are proposed as classification methods to investigate. The final choice should depend on the dataset, extracted features, and experimental findings.</p>
+<h3>7.5 Evaluation</h3>
+<p>Proposed evaluation measures include accuracy, precision, and recall. The evaluation design should use an appropriate separation of training and testing data and should report results transparently for each category where possible.</p>
+</section>
+
+<section id="scope">
+<h2>8. Scope and Limitations</h2>
+<p>The proposed study focuses on image-based analysis of four categories: lumpy skin disease, ringworm, wart disease, and healthy cattle skin. It considers image preprocessing, visual feature extraction, classification, and performance evaluation.</p>
+<p>The study is limited to visible information that can be represented in images. An image-based approach cannot replace a veterinary examination or laboratory diagnosis. Performance may also be affected by dataset size, class balance, image quality, lighting, background variation, and label reliability.</p>
+</section>
+
+<section id="outcomes">
+<h2>9. Expected Outcomes</h2>
+<ul>
+<li>A prepared and organized collection of labelled cattle skin images, subject to dataset availability.</li>
+<li>An investigation of preprocessing techniques for cattle skin images.</li>
+<li>A description of useful visual features for the selected categories.</li>
+<li>A comparison or selection of suitable classification methods based on the study design.</li>
+<li>An evaluation framework using accuracy, precision, and recall.</li>
+</ul>
+<p class="note">These are expected outcomes of the proposed research. No experimental results or achieved classification accuracy are claimed on this website.</p>
+</section>
+
+<section id="schedule">
+<h2>10. Proposed Work Plan</h2>
+<table>
+<thead>
+<tr><th>Activity</th><th>Duration</th></tr>
+</thead>
+<tbody>
+<tr><td>Topic selection and proposal preparation</td><td>1 week</td></tr>
+<tr><td>Literature review</td><td>1 week</td></tr>
+<tr><td>Problem definition and objectives</td><td>1 week</td></tr>
+<tr><td>Dataset exploration and collection</td><td>2 weeks</td></tr>
+<tr><td>Methodology design</td><td>2 weeks</td></tr>
+<tr><td>Expected outcomes and evaluation planning</td><td>1 week</td></tr>
+<tr><td>Proposal writing and revision</td><td>1 week</td></tr>
+<tr><td>Final submission</td><td>1 week</td></tr>
+<tr><th>Total</th><th>10 weeks</th></tr>
+</tbody>
+</table>
+</section>
+
+<section id="conclusion">
+<h2>11. Conclusion</h2>
+<p>This proposal presents a plan to investigate the detection and classification of visible cattle skin diseases using computer vision and digital image processing. It focuses on four image categories and outlines a methodology involving dataset exploration, preprocessing, feature extraction, classification, and evaluation. The proposed work may contribute to further research into image-based support for cattle health assessment. The approach should be considered a research aid rather than a replacement for veterinary diagnosis.</p>
+</section>
+
+<section id="references">
+<h2>12. References</h2>
+<ol>
+<li>Lake. (2019). Study on a mobile expert system for cattle disease diagnosis using image processing and deep learning. Addis Ababa University. <span class="small">Full title and publication details to be verified.</span></li>
+<li>Gedefa, Mamo, and Olana. (2023). Study on cattle skin disease classification using deep learning. Jimma University. <span class="small">Full title and publication details to be verified.</span></li>
+<li>Saqib et al. (2024). Study on lumpy skin disease diagnosis using MobileNetV2 and RMSProp. <em>PLOS ONE, 19</em>(8). <span class="small">Full article title, DOI, and author details to be verified.</span></li>
+</ol>
+<p><strong>Suggested website citation:</strong><br>
+Abezaw Te. (2027). <em>Detection and Classification of Visible Cattle Skin Diseases Using Computer Vision and Digital Image Processing</em>. Research website. [Insert the final published website URL].</p>
+</section>
+
+</main>
+<footer>
+<p><strong>Abezaw Te · 2027</strong></p>
+<p>Research proposal website · Cattle skin disease detection using computer vision and digital image processing.</p>
+<p class="small">This website describes a proposed study and does not present completed experimental findings.</p>
+</footer>
+</body>
+</html>
 <!DOCTYPE html>
 <html lang="en">
 <head>
